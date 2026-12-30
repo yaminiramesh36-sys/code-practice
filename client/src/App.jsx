@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import Editor from "@monaco-editor/react";
 import { io } from "socket.io-client";
 
-const socket = io("http://localhost:5000");
+const socket = io("https://code-practice-glyk.onrender.com");
 
 function App() {
   const params = new URLSearchParams(window.location.search);
